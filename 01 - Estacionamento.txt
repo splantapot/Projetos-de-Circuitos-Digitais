@@ -1,0 +1,30 @@
+Projeto 01:
+
+O objetivo é projetar um sistema que gerencie a entrada e saída de veículos em um estacionamento com capacidade limitada, exibindo o status em tempo real.
+
+📋 Requisitos do Projeto
+Sensores de Entrada/Saída: Utilize dois botões (ou switches) para simular os sensores de passagem.
+
+Contador de Vagas: Um contador bidirecional (Up/Down) que rastreia quantos carros estão no local.
+
+Capacidade Máxima: O sistema deve suportar até 15 carros (use 4 bits).
+
+Sinalização (FSM):
+
+Verde: Estacionamento com vagas.
+
+Amarelo: Última vaga disponível.
+
+Vermelho: Estacionamento lotado (bloqueia o contador de subir).
+
+Display: Use um decodificador para display de 7 segmentos para mostrar o número atual de carros.
+
+🧠 Destaque Teórico: Lógica de Controle
+O grande desafio não é apenas contar, mas garantir que o contador não ultrapasse 15 (overflow) e não desça abaixo de 0 (underflow), além de gerenciar os estados das luzes baseando-se nas saídas do contador.
+
+🛠️ Especificações no Logisim
+Não use o componente pronto "Counter" do Logisim logo de cara. Tente montar a lógica do contador usando Flip-Flops JK ou D.
+
+Implemente a lógica de "Lotado" usando portas lógicas que desabilitem o sinal de clock do contador de subida quando o valor for 1111.
+
+Upgrade para Nível Superior: Consegue adicionar um sistema de senha de 4 bits para permitir a abertura da cancela (um sinal de saída extra) antes do carro entrar?
